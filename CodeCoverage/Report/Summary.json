@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "generatedon": "2026-11-25T12:24:30Z",
+    "parser": "MultiReportParser (2x OpenCoverParser)",
+    "assemblies": 2,
+    "classes": 2,
+    "files": 2,
+    "coveredlines": 47,
+    "uncoveredlines": 0,
+    "coverablelines": 47,
+    "totallines": 95,
+    "linecoverage": 100,
+    "coveredbranches": 0,
+    "totalbranches": 0,
+    "coveredmethods": 8,
+    "totalmethods": 8,
+    "methodcoverage": 100
+ },
+  "coverage": {
+    "assemblies": [
+      { "name": "NavigationManager", "classes": 1, "coverage": 100, "coveredlines": 15, "coverablelines": 15, "totallines": 30, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 4, "totalmethods": 4, "classesinassembly": [
+        { "name": "Scripts.Navigation.NavigationManager", "coverage": 100, "coveredlines": 15, "coverablelines": 15, "totallines": 30, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 4, "totalmethods": 4 } ] },
+      { "name": "Tests", "classes": 1, "coverage": 100, "coveredlines": 32, "coverablelines": 32, "totallines": 65, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 4, "totalmethods": 4, "classesinassembly": [
+        { "name": "NavigationManagerTests", "coverage": 100, "coveredlines": 32, "coverablelines": 32, "totallines": 65, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 4, "totalmethods": 4 } ] } ]
+  }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<coverage version="1.0" date="2026-11-25_09-24-30" tag="">
+  <assembly name="NavigationManager">
+    <class name="Scripts.Navigation.NavigationManager" coveredlines="15" coverablelines="15" totallines="30" coveredbranches="0" totalbranches="0" />
+  </assembly>
+  <assembly name="Tests">
+    <class name="NavigationManagerTests" coveredlines="32" coverablelines="32" totallines="65" coveredbranches="0" totalbranches="0" />
+  </assembly>
+</coverage>
