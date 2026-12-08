@@ -36,6 +36,8 @@ jobs:
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         with:
           projectPath: .
+          # Project uses 6000.3.19f1; pinned to a nearby 6000.3 release with full GameCI image support (v3 and v4).
+          unityVersion: 6000.3.10f1
           testMode: editmode
           customParameters: -assemblyNames Tests
           artifactsPath: test-results
