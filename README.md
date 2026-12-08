@@ -9,3 +9,10 @@ Medium article: https://medium.com/@igor.hos/unity-tdd-criando-mocks-para-teste-
 Code Coverage Package Unity Package (https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.3/manual/index.html)
 
 <img src="media/tdd_code_coverage.png">
+
+
+GitHub Workflow Running All The Unit Tests (Editor Mode)
+
+<img src="media/git_workflow_run_unit_tests.png">
+
+
